@@ -1,0 +1,8 @@
+weights/
+*.part
+.venv/
+__pycache__/
+*.pyc
+FELLM-result.json
+FELLM-Approved*.ipynb
+node_modules/
