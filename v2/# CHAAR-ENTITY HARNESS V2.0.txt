@@ -1,0 +1,2130 @@
+# CHAAR-ENTITY HARNESS V2.0
+## Product Requirements Document — Adaptive Multi-Entity Intelligence System
+
+Version 2.0  
+Product vision by Dev Pratap Singh  
+Status — Final design specification for implementation
+
+---
+
+# INDEX
+
+| No. | Component | Purpose |
+|---|---|---|
+| 01 | Product vision | Overall intelligence objective |
+| 02 | Fundamental principles | System ke permanent rules |
+| 03 | System architecture | Complete internal structure |
+| 04 | Human–Intelligence Bridge | Human intent understanding |
+| 05 | Center | Primary intelligence |
+| 06 | Left | Logical and analytical intelligence |
+| 07 | Right | Practical and contextual intelligence |
+| 08 | Deep | Metacognition and orchestration |
+| 09 | Speed architecture | Asynchronous parallel thinking |
+| 10 | Resource allocation | Dynamic intelligence distribution |
+| 11 | Deduction network | Problem decomposition |
+| 12 | Independent reasoning | Intellectual independence |
+| 13 | Contradiction engine | Disagreement resolution |
+| 14 | Evidence engine | Truth verification |
+| 15 | Memory architecture | Permanent experience retention |
+| 16 | Continuous learning | Experience-based improvement |
+| 17 | Backpropagation | Root-cause identification |
+| 18 | Intent engineering | Individual model optimization |
+| 19 | Creativity engine | Novel solution discovery |
+| 20 | Self-awareness | Understanding internal capabilities |
+| 21 | Decision engine | Final answer selection |
+| 22 | User interface | Complete visualization and control |
+| 23 | System engineering | Implementation architecture |
+| 24 | Evaluation | Intelligence measurement |
+| 25 | Acceptance criteria | V2 completion requirements |
+
+Tumhari original requirements ko core specification maana gaya hai. Meri additional intelligence mechanisms ko `[+]` se mark kiya hai. Numerical allocations aur performance targets proposed engineering defaults hain.
+
+---
+
+# 01. PRODUCT VISION
+
+Ek aisa integrated intelligence system develop karna jo:
+
+- Human intent deeply samjhe.
+- Problems ko individual deductions mein decompose kare.
+- Har deduction par multiple powerful intelligences ka contribution le.
+- Independently reason kare.
+- Apni reasoning continuously monitor kare.
+- Apni individual entities ki strengths aur weaknesses samjhe.
+- Previous experiences se apni future thinking strategy improve kare.
+- Complex problems par thousands of reasoning operations coordinate kar sake.
+- Apni galtiyon ke actual causes identify kare.
+- Time ke saath increasingly capable bane.
+
+Ultimate objective — Human-like cognitive flexibility, computer-scale computational capacity aur continuously improving metacognition ko combine karna.
+
+V2 mein machine consciousness establish hone ka claim nahi kiya jayega. Usse associated individual cognitive capabilities separately develop aur measure hongi.
+
+### 1.1 Product identity
+
+Poora intelligence package jointly develop hoga.
+
+```mermaid
+flowchart TD
+    A["Integrated Intelligence V2"]
+    A --> B["Deep"]
+    A --> C["Center"]
+    A --> D["Left"]
+    A --> E["Right"]
+    B --> F["Accumulated experience"]
+    C --> F
+    D --> F
+    E --> F
+    F --> G["Improved future behaviour"]
+    G --> A
+```
+
+Center ek particular powerful foundation model hoga.
+
+Deep, Left, Right, memory, orchestration, verification aur remaining harness hamare proprietary systems honge.
+
+Poora package ek saath evolve karega.
+
+### 1.2 Permanent model association
+
+- Center ki identity fixed rahegi.
+- Left, Right aur Deep ki identities fixed rahengi.
+- Har entity ka individual performance history maintain hoga.
+- Entities ke beech interaction history maintain hogi.
+- Deep ki optimization isi particular combination ke according hogi.
+- Foundation model update hone par compatibility aur calibration dobara evaluate hogi.
+- Silent model replacement prohibited hoga.
+
+Package ki accumulated intelligence uski identity ka part hogi.
+
+---
+
+# 02. FUNDAMENTAL PRINCIPLES
+
+Ye V2 ke non-negotiable architectural principles hain.
+
+| No. | Principle | Requirement |
+|---|---|---|
+| 1 | Human intent supremacy | User ka approved objective highest priority |
+| 2 | Collective participation | Har deduction mein chaaron ka contribution |
+| 3 | Intellectual independence | Initial reasoning independently hogi |
+| 4 | Shared awareness | Independent reasoning ke baad relevant knowledge sharing |
+| 5 | Continuous cognition | Active problem par continuous monitoring |
+| 6 | Adaptive intelligence | Experience future behaviour change kare |
+| 7 | Truth over consensus | Agreement se factual verification automatically establish nahi hogi |
+| 8 | Causal accountability | Har failure ka responsible cause trace ho |
+| 9 | Cognitive diversity | Different approaches explore hon |
+| 10 | Epistemic honesty | Uncertainty openly represent ho |
+| 11 | Permanent association | Particular model combination collectively evolve kare |
+| 12 | Dynamic allocation | Deep thinking resources control kare |
+| 13 | Reversibility | Galat deduction aur dependent conclusions reopen ho sakein |
+| 14 | Self-improvement | System apni reasoning strategy evaluate kare |
+| 15 | Quality-first execution | Intelligence aur correctness ko primary optimization objective rakha jaye |
+
+Abhi cost primary constraint nahi hogi. System unnecessary computation, infinite loops aur repeated identical reasoning prevent karega.
+
+---
+
+# 03. COMPLETE SYSTEM ARCHITECTURE
+
+```mermaid
+flowchart TD
+    U["Human"]
+    U --> HB["Human–Intelligence Bridge"]
+    HB --> IM["Approved intent map"]
+    IM --> DP["Deep"]
+
+    MEM["Long-term memory"] --> DP
+    DP --> DN["Deduction network"]
+
+    DN --> L["Left"]
+    DN --> C["Center"]
+    DN --> R["Right"]
+    DN --> DI["Deep independent assessment"]
+
+    L --> V["Contribution collection"]
+    C --> V
+    R --> V
+    DI --> V
+
+    V --> CE["Contradiction engine"]
+    CE --> EV["Evidence engine"]
+    EV --> J{"Decision"}
+
+    J -->|Unresolved| DP
+    J -->|New information needed| HB
+    J -->|Established| SYN["Final synthesis"]
+
+    SYN --> ANS["Answer and evidence"]
+    ANS --> U
+
+    ANS --> OUT["Outcome evaluation"]
+    OUT --> LE["Learning engine"]
+    LE --> MEM
+```
+
+### 3.1 Intelligence layers
+
+| Layer | Responsibility |
+|---|---|
+| Human layer | Actual requirements |
+| Intent layer | Requirements interpretation |
+| Metacognitive layer | Thinking strategy |
+| Reasoning layer | Independent intellectual work |
+| Deduction layer | Logical dependencies |
+| Verification layer | Evidence and correctness |
+| Learning layer | Behavioural improvement |
+| Memory layer | Accumulated experience |
+| Communication layer | Human-readable output |
+
+### 3.2 Control granularity
+
+System har externally represented reasoning operation control karega.
+
+- Input context.
+- Current objective.
+- Available evidence.
+- Expected deduction.
+- Permitted assumptions.
+- Alternative hypotheses.
+- Verification requirements.
+- Resource allocation.
+- Next operation.
+- Acceptance or rejection.
+
+Closed foundation model ke inaccessible internal thoughts par direct control available nahi hoga. V2 reasoning ko explicit, individually controllable operations mein structure karega.
+
+Future mein model-level inference access milne par finer control explore kiya ja sakta hai.
+
+---
+
+# 04. HUMAN–INTELLIGENCE BRIDGE
+
+Ye poore system ka entry point hoga.
+
+Objective — Human ke actual intended problem aur system ke interpreted problem ke beech maximum alignment establish karna.
+
+## 4.1 Input decomposition
+
+Har user input ko following components mein divide kiya jayega.
+
+| Component | Meaning |
+|---|---|
+| Primary goal | User ultimately kya achieve karna chahta hai |
+| Secondary goals | Additional desirable outcomes |
+| Constraints | Mandatory restrictions |
+| Preferences | User ki personal choices |
+| Facts | Already available information |
+| Assumptions | System dwara interpreted information |
+| Unknowns | Missing information |
+| Endpoints | Individually deliverable outcomes |
+| Success criteria | Kaise pata chalega ki problem solve hui |
+| Exclusions | Kya intentionally solve nahi karna |
+| Dependencies | Kaunsa goal kis information par dependent hai |
+| Trade-offs | Kin objectives ke beech conflict hai |
+
+## 4.2 Example
+
+User input:
+
+> How to study and learn without much fatigue and even faster? I like to walk while studying.
+
+```mermaid
+flowchart TD
+    A["Study better"]
+    A --> B["Reduce mental fatigue"]
+    A --> C["Increase learning speed"]
+    A --> D["Maintain understanding"]
+    A --> E["Walking preference"]
+
+    B --> F["Attention"]
+    B --> G["Recovery"]
+
+    C --> H["Time to understand"]
+    C --> I["Time to retain"]
+
+    D --> J["Delayed recall"]
+    D --> K["Practical application"]
+
+    E --> L["Walking-compatible methods"]
+```
+
+System user ko visibly show karega:
+
+- Kaunsa endpoint user ke kis sentence se originate hua.
+- Kaunsa endpoint explicitly requested hai.
+- Kaunsa inferred hai.
+- Kaunsa optional suggestion hai.
+- Kaunsa assumption answer significantly change kar sakta hai.
+
+## 4.3 Manual controls
+
+User kar sakega:
+
+- Endpoint add.
+- Endpoint remove.
+- Endpoint edit.
+- Merge and split.
+- Priority change.
+- Assumption accept or reject.
+- Additional context provide.
+- Mandatory output define.
+- Scope lock.
+- Success criteria edit.
+
+## 4.4 [+] Assumption sensitivity
+
+Deep internally assess karega ki kisi assumption ke change hone se final answer kitna change hoga.
+
+Example:
+
+| Assumption | Impact |
+|---|---|
+| Walking speed | Low |
+| Subject mathematical hai | High |
+| Exam kal hai | Very high |
+| Goal long-term retention hai | Very high |
+| User ke paas daily 10 hours hain | High |
+
+High-impact ambiguity pehle clarify hogi.
+
+Agar user clarification skip kare, system corresponding conditional scenarios maintain karega.
+
+## 4.5 [+] Reverse intent verification
+
+Reasoning start hone se pehle system ek expected deliverable preview generate karega.
+
+Example:
+
+> Final answer mein fatigue reduction, learning speed, retention, walking-compatible methods aur measurable study routine cover honge.
+
+User verify kar sakega ki expected answer uski actual requirement se match karta hai.
+
+Approved map ko unique revision ID milegi.
+
+Approval ke bina main reasoning execution start nahi hogi.
+
+---
+
+# 05. CENTER — PRIMARY INTELLIGENCE
+
+Center ek extremely powerful foundation model hoga.
+
+### Responsibilities
+
+- Problem comprehension.
+- Complex reasoning.
+- Knowledge integration.
+- Mathematical reasoning.
+- Solution generation.
+- Multi-domain synthesis.
+- Abstract thinking.
+- Alternative solution generation.
+- Final answer drafting.
+- Individual deduction solving.
+
+Center complete system mein central solution generation responsibility maintain karega.
+
+### Center ke operational controls
+
+Deep Center ke liye define karega:
+
+- Current intent.
+- Relevant context.
+- Reasoning objective.
+- Known weaknesses to avoid.
+- Required precision.
+- Applicable constraints.
+- Available tools.
+- Expected structured output.
+- Verification conditions.
+
+### [+] Multiple solution generation
+
+Important deductions ke liye Center independent solution approaches generate kar sakega.
+
+Example:
+
+- Direct analytical approach.
+- Mathematical optimization.
+- First-principles derivation.
+- Reverse engineering.
+- Counterexample-based approach.
+- Simulation-based approach.
+
+Deep decide karega ki problem ke liye kitne approaches necessary hain.
+
+Center apne answer ko independently final approval nahi de sakega.
+
+---
+
+# 06. LEFT — LOGICAL INTELLIGENCE
+
+Left independently powerful analytical intelligence hogi.
+
+### Core capabilities
+
+1. Formal logic.
+2. Mathematical derivation.
+3. Constraint satisfaction.
+4. Algorithmic reasoning.
+5. Statistical reasoning.
+6. Probability.
+7. Optimization.
+8. Consistency checking.
+9. Counterexample discovery.
+10. Complexity analysis.
+11. Computational verification.
+12. Independent solution generation.
+
+Left har deduction ka apna solution derive karega.
+
+### Example
+
+Problem — Kya proposed business model profitable hai?
+
+Left evaluate karega:
+
+- Revenue equation.
+- Fixed and variable costs.
+- Break-even point.
+- Sensitivity to pricing.
+- Unit economics.
+- Necessary assumptions.
+- Mathematical consistency.
+- Failure boundaries.
+
+### Dedicated tools
+
+- Python execution.
+- Symbolic mathematics.
+- Constraint solvers.
+- Statistical analysis.
+- Numerical simulation.
+- Unit testing.
+- Structured data processing.
+
+### [+] Falsification capability
+
+Left deliberately aise examples search karega jahan proposed conclusion fail hota hai.
+
+Ek valid counterexample milne par universal claim reopen hoga.
+
+---
+
+# 07. RIGHT — PRACTICAL AND CONTEXTUAL INTELLIGENCE
+
+Right independent real-world intelligence hogi.
+
+### Core capabilities
+
+1. Real-world feasibility.
+2. Contextual reasoning.
+3. Human behaviour.
+4. Market understanding.
+5. External research.
+6. Historical precedent.
+7. Environmental constraints.
+8. Practical implementation.
+9. Unintended consequences.
+10. Common-sense reasoning.
+11. Evidence evaluation.
+12. Independent solution generation.
+
+### Example
+
+Same business model ke liye Right evaluate karega:
+
+- Customers actually purchase karenge?
+- Market mein existing alternatives kya hain?
+- Distribution practically possible hai?
+- Customer acquisition assumptions realistic hain?
+- Competitors ka response kya ho sakta hai?
+- Implementation mein kaunse practical failures possible hain?
+
+### Dedicated tools
+
+- Web research.
+- Research paper retrieval.
+- User-provided documents.
+- Structured databases.
+- Real-world datasets.
+- Historical case studies.
+- Source comparison.
+
+### [+] Perspective simulation
+
+Right relevant stakeholders ke perspective se problem examine karega.
+
+Example:
+
+- Customer.
+- Founder.
+- Competitor.
+- Employee.
+- Investor.
+- Regulator.
+
+Har simulated perspective ko inference ke roop mein label kiya jayega.
+
+---
+
+# 08. DEEP — METACOGNITIVE INTELLIGENCE
+
+Deep poore system ka highest-level cognitive controller hoga.
+
+Deep ko simultaneously complete problem, current reasoning state, entity-specific capability history aur overall system performance samajhna hoga.
+
+## 8.1 Deep ki responsibilities
+
+| Function | Responsibility |
+|---|---|
+| Intent setting | Har entity ko thinking direction dena |
+| Problem decomposition | Deduction network organize karna |
+| Monitoring | Active reasoning continuously observe karna |
+| Allocation | Resources distribute karna |
+| Prediction | Possible errors anticipate karna |
+| Intervention | Incorrect direction interrupt karna |
+| Independent reasoning | Apna deduction derive karna |
+| Conflict management | Disagreement investigate karwana |
+| Memory retrieval | Relevant past experiences identify karna |
+| Learning | Successful strategies retain karna |
+| Diagnosis | Root cause identify karna |
+| Planning | Next reasoning operations decide karna |
+| Termination | Sufficient reasoning establish karna |
+| Self-evaluation | Apne decisions ka impact measure karna |
+
+## 8.2 Deep ke internal functions
+
+```mermaid
+flowchart TD
+    D["Deep"]
+    D --> P["Planning"]
+    D --> M["Monitoring"]
+    D --> I["Independent reasoning"]
+    D --> L["Learning"]
+
+    P --> A["Intent and allocation"]
+    M --> B["Risk and intervention"]
+    I --> C["Alternative assessment"]
+    L --> E["Future optimization"]
+
+    A --> F["Active reasoning"]
+    B --> F
+    C --> F
+    E --> P
+```
+
+Ye chaar internal functions ek hi Deep intelligence ke parts hain.
+
+## 8.3 Deep ki independence
+
+Deep jab baaki entities ko direction dega, tab unhe expected answer reveal nahi karega.
+
+Example:
+
+Incorrect direction:
+
+> Answer 900 km hona chahiye. Dobara calculate karo.
+
+Correct direction:
+
+> One-way distance aur total travelled distance ke beech distinction verify karo. Return journey ki assumption identify karo.
+
+Deep ki own independent assessment bhi initial contribution exchange se pehle record hogi.
+
+## 8.4 [+] Deep can be wrong
+
+Deep ke decisions automatically correct assume nahi honge.
+
+Left, Center aur Right:
+
+- Deep ki incorrect assumption challenge kar sakenge.
+- Allocation change request kar sakenge.
+- Missing endpoint report kar sakenge.
+- Contradictory evidence submit kar sakenge.
+
+Deep ke incorrect interventions bhi permanent performance history mein record honge.
+
+---
+
+# 09. SPEED ARCHITECTURE
+
+Final speed hierarchy:
+
+**Deep > Center = Left = Right**
+
+| Entity | Relative target speed | Working behaviour |
+|---|---:|---|
+| Deep | 4× | Continuous monitoring and decisions |
+| Center | 1× | Independent reasoning |
+| Left | 1× | Independent reasoning |
+| Right | 1× | Independent reasoning |
+
+4× initial engineering target hai. Actual useful decision latency benchmark karke tune hogi.
+
+## 9.1 Asynchronous execution
+
+```mermaid
+sequenceDiagram
+    participant D as Deep
+    participant C as Center
+    participant L as Left
+    participant R as Right
+
+    D->>C: Assign deduction
+    D->>L: Assign deduction
+    D->>R: Assign deduction
+
+    par Parallel work
+        C->>C: Generate solution
+        L->>L: Derive independently
+        R->>R: Investigate evidence
+    and Continuous control
+        D->>D: Monitor progress
+        D->>D: Predict risks
+        D->>D: Update priorities
+        D->>D: Prepare next allocation
+    end
+
+    C-->>D: Contribution
+    L-->>D: Contribution
+    R-->>D: Contribution
+```
+
+Deep ko har intervention ke liye complete reasoning round khatam hone ka wait nahi karna padega.
+
+## 9.2 Speed implementation
+
+Deep ke do execution paths honge.
+
+### Fast monitoring
+
+- Incoming events.
+- Invalid assumptions.
+- Missing dependencies.
+- Repeated answers.
+- Resource requirements.
+- Progress detection.
+- Conflict detection.
+
+### Deliberative reasoning
+
+- Complex strategic decisions.
+- Independent deductions.
+- Capability assessment.
+- Root-cause diagnosis.
+- Learning policy updates.
+
+Fast monitoring ko lightweight deterministic operations aur fast model calls support karenge.
+
+Deep ki actual intelligence evaluate karte waqt useful decisions measure honge. Empty monitoring events speed metric mein count nahi honge.
+
+---
+
+# 10. DYNAMIC RESOURCE ALLOCATION
+
+Deep har deduction ki requirements ke according resources distribute karega.
+
+Thinking speed aur total allocated work separately manage honge.
+
+### Illustrative allocation
+
+| Problem type | Center | Left | Right |
+|---|---:|---:|---:|
+| Mathematical proof | 30% | 55% | 15% |
+| Business strategy | 30% | 25% | 45% |
+| Scientific research | 25% | 35% | 40% |
+| Creative invention | 50% | 20% | 30% |
+| Algorithm optimization | 30% | 55% | 15% |
+| Human behaviour | 30% | 15% | 55% |
+| General reasoning | 34% | 33% | 33% |
+
+Ye percentages additional compute budget represent karte hain. Deep ka monitoring aur independent reasoning budget separately available rahega.
+
+## 10.1 Allocation parameters
+
+Deep consider karega:
+
+- Problem complexity.
+- Historical model performance.
+- Current uncertainty.
+- Evidence availability.
+- Error probability.
+- Deduction importance.
+- Number of dependent deductions.
+- Existing disagreements.
+- Expected benefit of additional reasoning.
+- Current execution quality.
+
+## 10.2 [+] Information gain
+
+Deep actively evaluate karega ki next thinking operation se kitni useful new information mil sakti hai.
+
+Example:
+
+| Additional operation | Expected usefulness |
+|---|---|
+| Same answer repeat karwana | Very low |
+| Missing assumption investigate karna | High |
+| Mathematical proof verify karna | High |
+| Independent source retrieve karna | High |
+| Already established calculation repeat karna | Low |
+
+Resources highest expected usefulness wali operations ko milenge.
+
+## 10.3 Minimum contribution rule
+
+Kisi bhi active deduction par kisi entity ka contribution silently skip nahi kiya jayega.
+
+Entity valid reason ke saath abstain kar sakti hai. Abstention ko agreement nahi maana jayega.
+
+---
+
+# 11. DEDUCTION NETWORK
+
+Ye V2 ka primary reasoning infrastructure hoga.
+
+Har problem ko interconnected, individually checkable deductions mein decompose kiya jayega.
+
+## 11.1 Deduction structure
+
+Har deduction ke paas following information hogi.
+
+| Field | Purpose |
+|---|---|
+| Deduction ID | Unique identity |
+| Question | Kya establish karna hai |
+| Parent deductions | Kin conclusions par dependent hai |
+| Related endpoints | Kis user requirement ko serve karta hai |
+| Facts | Available inputs |
+| Assumptions | Required assumptions |
+| Hypotheses | Possible answers |
+| Four contributions | Individual entity assessments |
+| Evidence | Supporting verification |
+| Counterevidence | Opposing information |
+| Uncertainty | Remaining doubt |
+| Status | Current state |
+| Revision | Current version |
+| Failure conditions | Kab deduction invalid hogi |
+| History | Previous attempts |
+
+## 11.2 Example network
+
+Problem — ₹7,000 mein Goa trip possible hai?
+
+```mermaid
+flowchart TD
+    D1["D1 Rooms required"]
+    D2["D2 Journey distance"]
+    D3["D3 Food requirement"]
+
+    D1 --> D4["D4 Hotel cost"]
+    D2 --> D5["D5 Fuel cost"]
+
+    D4 --> D6["D6 Per-person cost"]
+    D5 --> D6
+    D3 --> D6
+
+    D6 --> D7["D7 Budget feasibility"]
+    D7 --> E["Final answer"]
+```
+
+D2 change hone par:
+
+- D5 reopen.
+- D6 reopen.
+- D7 reopen.
+- Final answer invalidate.
+- D1, D3 aur D4 preserve.
+
+## 11.3 [+] Deduction granularity
+
+Har deduction sufficiently small honi chahiye taaki uski validity independently check ho sake.
+
+Example:
+
+Poor deduction:
+
+> Walking improves studying.
+
+Better decomposition:
+
+- Walking alertness improve karti hai?
+- Walking mood improve karti hai?
+- Walking familiar material recall ko affect karti hai?
+- Walking new information encoding ko affect karti hai?
+- Walking mathematical problem solving ko affect karti hai?
+- Walking actual mental recovery provide karti hai?
+
+Har claim ka individual verdict hoga.
+
+## 11.4 [+] Dynamic expansion
+
+Deduction network execution ke beech expand ho sakega.
+
+Kisi bhi entity ko missing dependency discover hone par new deduction propose karne ka right hoga.
+
+Deep verify karega:
+
+- Relevance.
+- Duplication.
+- Dependency.
+- Importance.
+- Expected contribution.
+
+Approved deduction network mein insert hogi.
+
+Circular dependencies detect karke resolve ki jayengi.
+
+---
+
+# 12. INDEPENDENT REASONING PROTOCOL
+
+Har deduction par following process execute hoga.
+
+### Stage 1 — Independent contribution
+
+Chaaron entities ko approved facts aur relevant instructions milengi.
+
+Initial response ke waqt kisi ko doosri entity ka solution nahi dikhega.
+
+### Stage 2 — Commitment
+
+Har entity submit karegi:
+
+- Proposed conclusion.
+- Concise justification.
+- Assumptions.
+- Evidence.
+- Confidence.
+- Strongest objection.
+- Failure conditions.
+- Alternative possibility.
+
+Contributions versioned aur locked hongi.
+
+### Stage 3 — Knowledge exchange
+
+Chaaron initial submissions ke baad relevant contributions share honge.
+
+### Stage 4 — Cross-examination
+
+Entities ek-doosre ke claims examine karengi.
+
+- Missing evidence.
+- Incorrect assumption.
+- Logical inconsistency.
+- Better alternative.
+- Conflicting interpretation.
+
+### Stage 5 — Revision
+
+Har entity justify karegi ki uska conclusion change hua ya maintain raha.
+
+### Stage 6 — Decision
+
+Evidence, dependency validity aur outstanding objections ke basis par deduction ka status determine hoga.
+
+## [+] Intellectual ownership
+
+Har useful discovery ke saath original contributor record hoga.
+
+Example:
+
+| Discovery | Entity |
+|---|---|
+| Missing return journey | Right |
+| Incorrect multiplication | Left |
+| Alternative approach | Center |
+| Misinterpreted user objective | Deep |
+
+Isse individual intelligence ka actual marginal contribution measure karna possible hoga.
+
+---
+
+# 13. CONTRADICTION ENGINE
+
+Agreement detection claim level par hogi.
+
+### Example
+
+| Entity | Statement |
+|---|---|
+| Left | Phone presence ke effects ka evidence mixed hai |
+| Center | Phone notifications focus disturb karti hain |
+| Right | Phone interruptions practical problem hain |
+| Deep | Phone presence strongest documented factors mein hai |
+
+V1 mein chaaron ko same answer mark kiya gaya tha.
+
+V2 following distinctions maintain karega.
+
+| Individual claim | Verdict |
+|---|---|
+| Notifications disturb focus | Broad agreement |
+| Mere phone presence reduces focus | Disputed |
+| Effect strongest factors mein hai | Insufficient evidence |
+| Phone door rakhna useful ho sakta hai | Conditional recommendation |
+
+## 13.1 Contradiction types
+
+- Factual contradiction.
+- Mathematical contradiction.
+- Assumption contradiction.
+- Definition contradiction.
+- Evidence-strength contradiction.
+- Temporal contradiction.
+- Scope contradiction.
+- Causal contradiction.
+- Recommendation contradiction.
+
+## 13.2 Resolution hierarchy
+
+1. Relevant direct verification.
+2. Valid formal proof or reproducible calculation.
+3. Applicable primary evidence.
+4. Independent supporting evidence.
+5. Conditional inference.
+6. Explicit unresolved status.
+
+Majority voting secondary signal hoga.
+
+Ek strong verified objection chaaron entities ke unsupported agreement ko overturn kar sakega.
+
+---
+
+# 14. EVIDENCE ENGINE
+
+Har claim ko appropriate verification method assign hoga.
+
+| Claim type | Verification |
+|---|---|
+| Arithmetic | Executable calculation |
+| Mathematical proposition | Proof or appropriate formal verification |
+| Code | Execution and tests |
+| Scientific statement | Relevant research |
+| Current fact | Current authoritative source |
+| User requirement | Approved intent map |
+| Historical statement | Reliable historical records |
+| Prediction | Assumptions and uncertainty |
+| Recommendation | Objective-specific reasoning and trade-offs |
+
+## 14.1 Evidence statuses
+
+| Status | Meaning |
+|---|---|
+| Verified | Appropriate verification successful |
+| Conditional | Assumptions true hone par valid |
+| Supported | Relevant evidence available |
+| Consensus | Entities agree, independent verification pending |
+| Disputed | Material disagreement present |
+| Unknown | Sufficient information unavailable |
+| Invalid | Incorrect establish hua |
+| Stale | Parent information change hui |
+
+## 14.2 [+] Evidence applicability
+
+Evidence attach karna sufficient nahi hoga.
+
+System evaluate karega:
+
+- Source actual claim support karta hai?
+- Population relevant hai?
+- Conditions match karti hain?
+- Outcome same hai?
+- Evidence causal hai ya correlational?
+- Source outdated toh nahi?
+- Opposing evidence available hai?
+- Conclusion evidence se stronger toh nahi hai?
+
+## 14.3 [+] Evidence independence
+
+Agar 10 articles same original research paper repeat karte hain, system underlying evidence ko ek original source family ke roop mein count karega.
+
+Similar model outputs ke shared failure patterns bhi track honge.
+
+---
+
+# 15. MEMORY ARCHITECTURE
+
+Ye tumhare poore product ki sabse important differentiating capability hai.
+
+Deep ko har authorized run ki detailed history maintain karni hai.
+
+Memory sirf previous answers retrieve karne tak limited nahi hogi. Har entity ka behaviour, interactions, interventions aur outcomes retain honge.
+
+## 15.1 Memory types
+
+| Memory | Stored information |
+|---|---|
+| Working memory | Current reasoning state |
+| Episodic memory | Previous complete problem runs |
+| Semantic memory | Established concepts and facts |
+| Procedural memory | Successful solving methods |
+| Entity memory | Individual entity behaviour |
+| Interaction memory | Entities ek-doosre ko kaise affect karti hain |
+| Error memory | Previous failures |
+| Intervention memory | Deep ke instructions ka impact |
+| User memory | Authorized user preferences and requirements |
+| Calibration memory | Predicted confidence versus actual correctness |
+| Counterfactual memory | Alternative decisions ke observed outcomes |
+| System memory | Architecture aur version history |
+
+## 15.2 Model-specific memory
+
+Deep har entity ke liye capability profile maintain karega.
+
+```mermaid
+flowchart TD
+    M["Center experience"]
+    M --> A["Domain strengths"]
+    M --> B["Recurring mistakes"]
+    M --> C["Instruction response"]
+    M --> D["Interaction behaviour"]
+
+    A --> E["Capability profile"]
+    B --> E
+    C --> E
+    D --> E
+    E --> F["Personalized future intent"]
+```
+
+### Illustrative Center profile
+
+| Parameter | Example observation |
+|---|---|
+| Mathematical reasoning | Strong |
+| Ambiguous specification | Assumptions prematurely accept karta hai |
+| Confidence calibration | Overconfident under incomplete information |
+| Long-context behaviour | Earlier constraints occasionally miss karta hai |
+| Preferred intervention | Explicit contradiction search |
+| Strongest complementary entity | Left on mathematical tasks |
+| Weakness trigger | Familiar-looking misleading questions |
+
+Ye illustrative profile hai. Actual profile independently evaluated historical runs se generate hogi.
+
+## 15.3 Individual performance dimensions
+
+Deep track karega:
+
+- Domain.
+- Problem type.
+- Difficulty.
+- Context length.
+- Model version.
+- Prompt structure.
+- Assigned intent.
+- Available tools.
+- Time taken.
+- Initial correctness.
+- Final correctness.
+- Error category.
+- Confidence.
+- Evidence quality.
+- Contribution uniqueness.
+- Other entities par impact.
+- Intervention effectiveness.
+
+## 15.4 [+] Interaction memory
+
+Individual performance ke saath combinations ka performance bhi maintain hoga.
+
+| Combination | Kya measure hoga |
+|---|---|
+| Center + Left | Logical correction capability |
+| Center + Right | Practical correction capability |
+| Left + Right | Independent discovery capability |
+| Deep + Center | Intent effectiveness |
+| Deep + Left | Analytical guidance effectiveness |
+| Deep + Right | Research guidance effectiveness |
+| All four | Collective problem-solving performance |
+
+Deep discover karega ki kaunsi combination kis situation mein particularly effective hai.
+
+## 15.5 Permanent retention and retrieval
+
+- Original authorized records retain honge.
+- Frequently useful knowledge efficiently indexed hoga.
+- Older experiences searchable archive mein rahengi.
+- Relevant experiences current reasoning context mein load hongi.
+- Contradictory historical records preserve honge.
+- Superseded knowledge current truth ke roop mein reuse nahi hogi.
+- User privacy aur deletion controls available honge.
+
+Internal private model reasoning ki jagah structured contributions, evidence, decisions aur observable behaviour store honge.
+
+---
+
+# 16. CONTINUOUS LEARNING ENGINE
+
+System har completed problem se seekhne ki capability maintain karega.
+
+```mermaid
+flowchart TD
+    A["Problem"]
+    A --> B["Reasoning"]
+    B --> C["Result"]
+    C --> D["Independent evaluation"]
+    D --> E["Failure and success analysis"]
+    E --> F["Memory update"]
+    F --> G["Strategy improvement"]
+    G --> H["Validation"]
+    H -->|Improved| I["Adopt strategy"]
+    H -->|Regressed| J["Reject or revise"]
+    I --> A
+    J --> E
+```
+
+## 16.1 Learning levels
+
+### Level 1 — Within-deduction learning
+
+Current deduction ke observations se immediate strategy adjust karna.
+
+### Level 2 — Within-problem learning
+
+Ek deduction par discovered weakness ko same problem ke remaining deductions mein account karna.
+
+### Level 3 — Cross-problem learning
+
+Previous problems ki verified learning future problems mein apply karna.
+
+### Level 4 — Meta-learning
+
+System evaluate karega ki kaunsi learning strategy khud sabse effective hai.
+
+### Level 5 — Architecture improvement
+
+Repeated structural failures ke basis par controlled architecture changes propose aur validate karna.
+
+## 16.2 [+] Learning from successful answers
+
+Correct answer bhi analyse hoga.
+
+Deep investigate karega:
+
+- Answer correct kyun hua?
+- Reasoning valid thi?
+- Koi invalid assumption accidentally compensate toh nahi hui?
+- Kaunsi entity ka contribution essential tha?
+- Same method different problem par work karega?
+- Kya result coincidence tha?
+
+## 16.3 [+] Verified learning
+
+Har experience memory mein store ho sakta hai, lekin permanent behaviour update ke liye appropriate evidence chahiye.
+
+Examples:
+
+- User preference — User confirmation.
+- Arithmetic — Executable result.
+- Code — Actual test outcome.
+- Prediction — Future observed outcome.
+- Scientific fact — Relevant evidence.
+- Reasoning strategy — Controlled comparison.
+
+Unverified self-generated conclusions ko automatically established knowledge nahi banaya jayega.
+
+---
+
+# 17. BACKPROPAGATION AND ROOT-CAUSE ANALYSIS
+
+Tumhare proposed backpropagation concept ko V2 mein observable reasoning operations aur causal replay ke through implement kiya jayega.
+
+## 17.1 Failure propagation
+
+```mermaid
+flowchart BT
+    A["Final answer incorrect"]
+    A --> B["D7 Budget verdict"]
+    B --> C["D6 Total cost"]
+    C --> D["D5 Fuel calculation"]
+    D --> E["D2 Travel distance"]
+    E --> F["Unconfirmed return assumption"]
+    F --> G["Human bridge missed clarification"]
+```
+
+System identify karega ki final answer kis original mistake ke kaaran incorrect hua.
+
+## 17.2 Error taxonomy
+
+| Code | Error |
+|---|---|
+| E01 | Intent misunderstanding |
+| E02 | Missing requirement |
+| E03 | Incorrect assumption |
+| E04 | Missing deduction |
+| E05 | Logical error |
+| E06 | Mathematical error |
+| E07 | Evidence mismatch |
+| E08 | Unsupported factual claim |
+| E09 | Incorrect synthesis |
+| E10 | Excessive confidence |
+| E11 | Incorrect resource allocation |
+| E12 | Harmful Deep intervention |
+| E13 | Memory retrieval error |
+| E14 | Correlated model failure |
+| E15 | Premature termination |
+| E16 | Stale dependency |
+| E17 | Correct answer through invalid reasoning |
+
+## 17.3 [+] Counterfactual replay
+
+Deep previous execution state restore karke controlled alternative runs perform kar sakega.
+
+Example:
+
+| Replay | Intervention |
+|---|---|
+| A | Original execution |
+| B | Center ko different intent |
+| C | Left ko additional verification |
+| D | Right ko independent source |
+| E | Deep ki original guidance remove |
+| F | Missing assumption correct |
+
+Agar particular intervention repeated controlled trials mein result improve karti hai, uski causal usefulness ka evidence accumulate hoga.
+
+## 17.4 Root mistake accounting
+
+Agar ek incorrect assumption se 15 dependent deductions invalid hoti hain, system report karega:
+
+- Original root errors — 1.
+- Affected deductions — 15.
+- Affected endpoints — Actual number.
+- Responsible operations — Traced records.
+- Correction impact — Observed result.
+
+Isse model ki capability measurement unnecessarily distort nahi hogi.
+
+---
+
+# 18. ADAPTIVE INTENT ENGINEERING
+
+Ye tumhari core invention ka central mechanism hoga.
+
+Deep har entity ko uski individual personality-like behavioural profile, current performance aur problem requirements ke basis par customized thinking instructions dega.
+
+## 18.1 Intent generation
+
+Intent following inputs se generate hoga:
+
+- Approved human objective.
+- Current deduction.
+- Entity identity.
+- Historical strengths.
+- Historical weaknesses.
+- Previous successful instructions.
+- Current uncertainty.
+- Known error triggers.
+- Remaining unresolved dependencies.
+- Applicable evidence requirements.
+
+## 18.2 Example evolution
+
+### Initial state
+
+Center ko instruction:
+
+> Solve the problem accurately and identify assumptions.
+
+### Experience accumulate hone ke baad
+
+Deep ne observe kiya ki Center familiar problems mein hidden conditions miss karta hai.
+
+Updated intent:
+
+> Identify conditions that distinguish this problem from its familiar variants. Explicitly test assumptions that could reverse the result.
+
+### Further verified experience ke baad
+
+Deep ne observe kiya ki mathematical proof problems mein excessive assumption checking Center ka productive exploration reduce karta hai.
+
+Ab guidance domain-specific ho jayegi.
+
+- Mathematics — Formal derivation priority.
+- Ambiguous planning — Assumption sensitivity priority.
+- Research — Evidence applicability priority.
+- Creative problems — Broader exploration priority.
+
+## 18.3 [+] Intent effectiveness measurement
+
+Har instruction ke impact ko separately track kiya jayega.
+
+| Metric | Meaning |
+|---|---|
+| Correction rate | Kitni mistakes prevent hui |
+| Regression rate | Kitne correct answers incorrect hue |
+| Discovery rate | Kitni new useful observations mili |
+| Redundancy | Kitna repeated content generate hua |
+| Generalization | New problems par bhi effective hai ya nahi |
+| Dependency impact | Kitne downstream errors prevent hue |
+
+## 18.4 [+] Exploration versus exploitation
+
+Deep hamesha sirf previously successful instructions repeat nahi karega.
+
+Controlled evaluation mode mein:
+
+- Established strategies reuse hongi.
+- New strategies experimentally evaluate hongi.
+- Ineffective strategies retire hongi.
+- Promising strategies validate hongi.
+
+Isse system historical behaviour mein permanently stuck hone se bachega.
+
+---
+
+# 19. CREATIVITY AND DISCOVERY ENGINE
+
+Tumhara objective highly intelligent collective system banana hai. Isliye creativity ko separately engineer karna important hai.
+
+## 19.1 Thinking modes
+
+| Mode | Function |
+|---|---|
+| Deductive | Known premises se conclusion |
+| Inductive | Observations se patterns |
+| Abductive | Available evidence ki best explanation |
+| Counterfactual | Conditions change karke outcome assess karna |
+| Analogical | Different domains ke structures connect karna |
+| Divergent | Multiple possibilities generate karna |
+| Convergent | Best solution select karna |
+| Adversarial | Existing conclusion challenge karna |
+| First principles | Fundamental facts se reconstruct karna |
+| Reverse reasoning | Desired outcome se requirements derive karna |
+| Causal | Mechanism aur actual causes investigate karna |
+
+Deep problem ke according appropriate combinations choose karega.
+
+## 19.2 [+] Independent hypothesis branches
+
+Complex problems mein multiple hypotheses simultaneously active rahengi.
+
+```mermaid
+flowchart TD
+    P["Original problem"]
+    P --> H1["Hypothesis A"]
+    P --> H2["Hypothesis B"]
+    P --> H3["Hypothesis C"]
+    H1 --> T1["Test implications"]
+    H2 --> T2["Test implications"]
+    H3 --> T3["Test implications"]
+    T1 --> E["Evidence comparison"]
+    T2 --> E
+    T3 --> E
+    E --> S["Select or combine"]
+```
+
+System prematurely ek hi solution ke around converge nahi karega.
+
+## 19.3 [+] Unknown unknowns discovery
+
+Har major problem par Deep periodically investigate karega:
+
+- Humne kya consider hi nahi kiya?
+- Kaunsa fundamental assumption invisible hai?
+- Kaunsa alternative problem formulation possible hai?
+- Kaunsi missing information result completely reverse kar sakti hai?
+- Kya user jis solution ki demand kar raha hai usse better underlying approach available hai?
+
+Newly discovered objectives ko user approval ke through scope mein include kiya jayega.
+
+## 19.4 [+] Cross-domain intelligence
+
+System similar structural problems different domains mein search karega.
+
+Example:
+
+| Problem | Potentially useful domains |
+|---|---|
+| Learning optimization | Cognitive science, scheduling, information theory |
+| Startup acceptance | Statistics, economics, psychology |
+| Traffic optimization | Graph theory, queueing theory |
+| Resource allocation | Operating systems, operations research |
+| Multi-entity reasoning | Control theory, distributed systems |
+
+Transferred principles ki applicability independently verify hogi.
+
+---
+
+# 20. SELF-AWARENESS AND METACOGNITION
+
+System ko apni operational capabilities ke baare mein continuously updated understanding maintain karni hai.
+
+## 20.1 System ko kya pata hona chahiye
+
+- Main kis objective par kaam kar raha hoon?
+- Abhi kitna solve hua hai?
+- Mujhe kya pata hai?
+- Mujhe kya nahi pata?
+- Main kya assume kar raha hoon?
+- Kaunsi conclusions unstable hain?
+- Meri kaunsi entity current situation mein strongest hai?
+- Kahan collective failure ka risk hai?
+- Main pehle similar problem mein kyun fail hua tha?
+- Kaunsa intervention ab useful ho sakta hai?
+- Kya meri confidence justified hai?
+- Kya user ke actual goal se deviation ho rahi hai?
+
+## 20.2 [+] Confidence calibration
+
+System apne confidence ko historical correctness ke against evaluate karega.
+
+Example:
+
+Agar system 100 predictions par approximately 90% confidence report karta hai aur sirf 65 correct hoti hain, Deep overconfidence identify karega.
+
+Confidence display historical calibration ke according adjust hoga.
+
+Insufficient historical observations hone par exact percentage ki jagah uncertainty range ya qualitative status show hoga.
+
+## 20.3 [+] Collective blind-spot detection
+
+Deep investigate karega ki chaaron entities kab ek jaise galat answers generate karti hain.
+
+Potential causes:
+
+- Same misleading context.
+- Similar training biases.
+- Incorrect shared assumption.
+- Same source dependency.
+- Deep ke leading instructions.
+- Familiar problem pattern.
+- Missing external knowledge.
+
+High correlated failure risk par independent external verification ki priority increase hogi.
+
+## 20.4 [+] Deep self-audit
+
+Deep apne har important intervention ke liye evaluate karega:
+
+- Intervention necessary thi?
+- Actual result improve hua?
+- Independent discovery suppress hui?
+- Correct reasoning accidentally interrupt hui?
+- Kisi entity ko disproportionate preference mili?
+- Kya main khud wrong assumption reinforce kar raha tha?
+
+Deep ki own learning ko separate evaluation controls govern karenge.
+
+---
+
+# 21. FINAL DECISION ENGINE
+
+Final answer tab generate hoga jab applicable stopping conditions satisfy ho jaayen.
+
+## 21.1 Deduction lifecycle
+
+```mermaid
+flowchart TD
+    A["Created"] --> B["Assigned"]
+    B --> C["Independent contributions"]
+    C --> D["Comparison"]
+    D --> E["Verification"]
+    E --> F{"Sufficient support?"}
+    F -->|Yes| G["Established"]
+    F -->|No| H["Investigate"]
+    H --> B
+    H -->|No further useful checks| I["Unresolved"]
+    G -->|New conflicting evidence| J["Reopened"]
+    J --> B
+```
+
+## 21.2 Dynamic stopping
+
+V1 ka fixed three-round mechanism V2 mein dynamic hoga.
+
+Reasoning continue hone ke conditions:
+
+- Important contradiction unresolved hai.
+- New useful evidence mil sakta hai.
+- Important assumption uncertain hai.
+- Alternative solution unexplored hai.
+- New deduction discovered hui hai.
+- Potential error ka impact high hai.
+
+Reasoning stop hone ke conditions:
+
+- Applicable verification complete hai.
+- Remaining uncertainty clearly bounded hai.
+- Additional attempts useful information produce nahi kar rahe.
+- User-defined execution limit reach hui.
+- External information unavailable hai.
+- Further progress ke liye user input required hai.
+
+Execution limits reach hone par unresolved claims explicitly visible rahenge.
+
+## 21.3 Endpoint completion
+
+Har endpoint ka separate result hoga.
+
+| Endpoint | Status |
+|---|---|
+| Requirement satisfied | Established |
+| Assumptions ke under satisfied | Conditional |
+| Partially addressed | Partial |
+| Conflicting information | Disputed |
+| Missing information | Blocked |
+| Currently unsolvable | Unresolved |
+
+## 21.4 Final answer structure
+
+Default user-facing answer:
+
+1. Direct answer.
+2. Key conclusions.
+3. Supporting evidence.
+4. Important assumptions.
+5. Remaining uncertainty.
+6. Alternatives and trade-offs.
+7. Recommended action, if applicable.
+
+User simplified answer aur complete investigation report ke beech switch kar sakega.
+
+---
+
+# 22. USER INTERFACE AND EXPERIENCE
+
+V2 single integrated intelligence workspace hoga.
+
+## 22.1 Navigation
+
+| Screen | Function |
+|---|---|
+| Problem | User input |
+| Intent Map | Human–system alignment |
+| Intelligence Network | Active reasoning |
+| Deduction Inspector | Individual reasoning examination |
+| Evidence | Verification |
+| Deep | Cognitive control and monitoring |
+| Memory | Accumulated learning |
+| Answer | Final deliverable |
+| Performance | Intelligence evaluation |
+| History | Previous executions |
+| Laboratory | Controlled experiments |
+
+## 22.2 Main workspace
+
+```mermaid
+flowchart TD
+    U["Problem and approved goals"]
+    U --> M["Live intelligence network"]
+    M --> L["Entity activity"]
+    M --> D["Deduction inspector"]
+    M --> C["Deep control panel"]
+    L --> V["Evidence and conflicts"]
+    D --> V
+    C --> V
+    V --> A["Final answer"]
+```
+
+### Live intelligence network
+
+Display:
+
+- Active deductions.
+- Dependency connections.
+- Individual entities.
+- Current assignments.
+- Reopened deductions.
+- Contradictions.
+- Evidence strength.
+- Completed endpoints.
+- Active hypotheses.
+- Historical comparison.
+
+### Visual status system
+
+| Colour | Meaning |
+|---|---|
+| Blue | Currently processing |
+| Green | Verified |
+| Purple | Deep intervention |
+| Orange | Uncertainty |
+| Red | Contradiction or failure |
+| Grey | Pending |
+| White | Unexplored |
+
+Every colour status ke saath text label aur distinguishable symbol bhi hoga.
+
+## 22.3 Deduction inspector
+
+Kisi deduction par click karne par:
+
+- Original question.
+- Why this deduction exists.
+- Parent dependencies.
+- Four independent contributions.
+- Initial versus revised conclusions.
+- Deep ke individual instructions.
+- Supporting evidence.
+- Opposing evidence.
+- Confidence.
+- Complete revision history.
+- Final decision justification.
+
+Manual controls:
+
+- Challenge deduction.
+- Add evidence.
+- Reject assumption.
+- Request alternative solution.
+- Reopen dependency.
+- Increase investigation depth.
+- Inspect affected endpoints.
+
+## 22.4 Deep dashboard
+
+Dashboard show karega:
+
+- Current strategy.
+- Active intent assignments.
+- Resource distribution.
+- Predicted risks.
+- Current bottlenecks.
+- Recently discovered mistakes.
+- Intervention history.
+- Previous similar experiences.
+- Successful corrections.
+- Harmful interventions.
+- Next planned operations.
+
+## 22.5 Memory dashboard
+
+User inspect kar sakega:
+
+- Center ki changing capabilities.
+- Left ki analytical performance.
+- Right ki practical accuracy.
+- Deep ki intervention quality.
+- Frequent mistakes.
+- Successful thinking strategies.
+- Historical confidence calibration.
+- Learning curves.
+- Retired strategies.
+- Model version compatibility.
+
+## 22.6 [+] What changed because of the harness?
+
+Har completed run mein dedicated section hoga.
+
+Example:
+
+| Observation | Outcome |
+|---|---|
+| Center initial answer | ₹6,972.50 |
+| Right identified | Return journey ambiguity |
+| Left verified | Additional ₹772.50 |
+| Deep action | Conditional scenarios requested |
+| Final answer | ₹6,972.50 or ₹7,745 |
+| Actual improvement | Unjustified definitive answer prevented |
+
+System hypothetical benefit aur experimentally measured benefit ko clearly distinguish karega.
+
+---
+
+# 23. SYSTEM ENGINEERING REQUIREMENTS
+
+## 23.1 Proposed technology stack
+
+| Component | Recommended technology |
+|---|---|
+| Frontend | React, TypeScript |
+| Graph visualization | React Flow, D3 |
+| Backend | Python, FastAPI |
+| Orchestration | Custom asynchronous execution engine |
+| Persistent database | PostgreSQL |
+| Semantic retrieval | pgvector |
+| Real-time events | WebSockets or SSE |
+| Working state | Redis |
+| Background execution | Temporal or equivalent durable workflow engine |
+| Mathematical verification | Python, SymPy |
+| Constraint verification | Z3 |
+| Code execution | Isolated sandbox |
+| Experiment tracking | MLflow or custom evaluation registry |
+| Deployment | Docker |
+| Observability | OpenTelemetry |
+
+Technology choices implementation recommendations hain. Proprietary intellectual work orchestration, memory, learning, intent generation aur collective reasoning mechanisms mein rahega.
+
+## 23.2 Primary database entities
+
+| Entity | Stores |
+|---|---|
+| IntelligencePackage | Fixed model combination |
+| EntityProfile | Individual capability profile |
+| Problem | Original problem |
+| IntentMap | Approved requirements |
+| Endpoint | Deliverable goal |
+| Deduction | Individual reasoning unit |
+| Dependency | Relationship between deductions |
+| Claim | Individually verifiable statement |
+| Contribution | Entity-specific output |
+| Evidence | Supporting material |
+| Conflict | Contradiction |
+| Intervention | Deep action |
+| Allocation | Assigned resources |
+| Experience | Historical execution |
+| Outcome | Actual evaluated result |
+| ErrorRecord | Identified failure |
+| Strategy | Thinking instructions |
+| Experiment | Controlled alternative execution |
+| PolicyVersion | Active learning strategy |
+| Evaluation | Measured capability |
+| MemoryRecord | Retained experience |
+
+## 23.3 Deduction data contract
+
+```json
+{
+  "deduction_id": "D5",
+  "run_id": "RUN_1042",
+  "revision": 3,
+  "question": "What is the total fuel cost?",
+  "parents": ["D2"],
+  "endpoints": ["E1", "E2"],
+  "facts": {
+    "fuel_price": 103,
+    "mileage": 15
+  },
+  "assumptions": [
+    "Return journey by the same car"
+  ],
+  "contributions": {
+    "center": "C_105",
+    "left": "L_105",
+    "right": "R_105",
+    "deep": "D_105"
+  },
+  "evidence": ["EV_101"],
+  "verification": {
+    "calculation": "verified",
+    "return_journey": "unconfirmed"
+  },
+  "result": {
+    "one_way": 3090,
+    "round_trip": 6180
+  },
+  "status": "conditional"
+}
+```
+
+## 23.4 Deep intent data contract
+
+```json
+{
+  "entity": "center",
+  "deduction_id": "D5",
+  "objective": "Calculate fuel expense",
+  "historical_risks": [
+    "Implicit return journey assumption"
+  ],
+  "instructions": [
+    "Identify unconfirmed journey conditions",
+    "Evaluate applicable scenarios independently"
+  ],
+  "required_checks": [
+    "Units",
+    "Distance",
+    "Fuel price",
+    "Mileage"
+  ],
+  "strategy_version": "S_24",
+  "evidence_required": true
+}
+```
+
+## 23.5 Core API requirements
+
+| Operation | Purpose |
+|---|---|
+| `POST /problems` | Create problem |
+| `POST /intents/generate` | Generate intent map |
+| `PATCH /intents/{id}` | Edit requirements |
+| `POST /intents/{id}/approve` | Approve scope |
+| `POST /runs` | Start reasoning |
+| `GET /runs/{id}/events` | Stream activity |
+| `POST /runs/{id}/pause` | Pause execution |
+| `POST /runs/{id}/resume` | Resume execution |
+| `POST /runs/{id}/cancel` | Stop execution |
+| `GET /deductions/{id}` | Inspect deduction |
+| `POST /deductions/{id}/challenge` | Challenge reasoning |
+| `POST /evidence` | Add supporting material |
+| `GET /entities/{id}/profile` | Inspect capability |
+| `GET /memory` | Inspect memory |
+| `POST /experiments` | Controlled replay |
+| `POST /outcomes` | Record verified outcome |
+| `GET /evaluations` | Inspect performance |
+| `GET /runs/{id}/export` | Export full observable run |
+
+## 23.6 Reliability requirements
+
+- Every important state change persistent hoga.
+- Interrupted run resume ho sakega.
+- Duplicate events duplicate deductions generate nahi karenge.
+- Stale workers newer results overwrite nahi kar sakenge.
+- Parent revision mismatch automatically detect hoga.
+- Failed entity contribution visible hogi.
+- Failed model call ko fabricated response se fill nahi kiya jayega.
+- Infinite reasoning cycles prevent honge.
+- Partial results recoverable rahenge.
+- Complete run reproducibility ke liye configuration and inputs record honge.
+
+## 23.7 Privacy and security
+
+- Private by default.
+- Explicit sharing permissions.
+- User-specific memory isolation.
+- Protected model credentials.
+- Encrypted stored sensitive information.
+- External documents treated as untrusted data.
+- Tool access restricted to required capabilities.
+- Memory deletion and export.
+- Learning records ke provenance checks.
+- User-authorized scope ke bahar external actions prohibited.
+
+## 23.8 Execution modes
+
+| Mode | Purpose |
+|---|---|
+| Demo | Predefined examples |
+| Live | Actual connected intelligence |
+| Research | Maximum-depth investigation |
+| Replay | Previous execution analysis |
+| Evaluation | Controlled benchmarking |
+| Learning | Strategy experiments |
+| Manual | Human-controlled reasoning progression |
+
+Demo aur live execution visually distinguishable honge.
+
+---
+
+# 24. INTELLIGENCE EVALUATION
+
+V2 ki success UI, number of calls ya apparent reasoning complexity se judge nahi hogi.
+
+Actual capability independently measure hogi.
+
+## 24.1 Cognitive capabilities
+
+| No. | Capability |
+|---|---|
+| 1 | Deductive reasoning |
+| 2 | Inductive reasoning |
+| 3 | Abductive reasoning |
+| 4 | Mathematical reasoning |
+| 5 | Logical consistency |
+| 6 | Counterfactual reasoning |
+| 7 | Causal reasoning |
+| 8 | Spatial reasoning |
+| 9 | Temporal reasoning |
+| 10 | Abstract reasoning |
+| 11 | Pattern recognition |
+| 12 | Creative problem-solving |
+| 13 | Planning |
+| 14 | Decision-making |
+| 15 | Constraint satisfaction |
+| 16 | Practical intelligence |
+| 17 | Human intent understanding |
+| 18 | Perspective-taking |
+| 19 | Ambiguity detection |
+| 20 | Error detection |
+| 21 | Self-correction |
+| 22 | Memory retrieval |
+| 23 | Transfer learning |
+| 24 | Confidence calibration |
+| 25 | Knowledge integration |
+| 26 | Evidence evaluation |
+| 27 | Novel hypothesis generation |
+| 28 | Long-horizon reasoning |
+| 29 | Cognitive flexibility |
+| 30 | Metacognition |
+
+## 24.2 Mandatory comparison systems
+
+| System | Configuration |
+|---|---|
+| A | Center alone, single call |
+| B | Center alone with equivalent compute and tools |
+| C | Four entities with neutral instructions |
+| D | Four entities with adaptive Deep, without historical learning |
+| E | Complete V2 with accumulated memory |
+| F | V2 with a validated historical strategy disabled |
+
+Comparisons:
+
+- A vs E — Complete user benefit.
+- B vs E — Architecture ka actual benefit.
+- C vs D — Deep orchestration ka benefit.
+- D vs E — Historical learning ka benefit.
+- E vs F — Particular learned strategy ka benefit.
+
+## 24.3 Benchmark dataset
+
+Initial proposed dataset:
+
+| Category | Problems |
+|---|---:|
+| Mathematics and logic | 200 |
+| Coding and algorithms | 200 |
+| Scientific reasoning | 150 |
+| Real-world planning | 150 |
+| Business and economics | 100 |
+| Ambiguous requirements | 150 |
+| Misleading problems | 150 |
+| Creativity | 100 |
+| Multi-step reasoning | 100 |
+| Memory and learning | 100 |
+| Human intent | 100 |
+| Total | 1,500 |
+
+Dataset split:
+
+- 200 development problems.
+- 800 calibration problems.
+- 500 locked evaluation problems.
+
+Related question variants same split mein rakhe jayenge. Evaluation answers learning memory mein leak nahi honge.
+
+## 24.4 Core metrics
+
+| Metric | Measurement |
+|---|---|
+| Accuracy | Correct outcomes / evaluated outcomes |
+| Intent coverage | Satisfied mandatory requirements / total mandatory requirements |
+| Unsupported verification | Unsupported claims incorrectly marked verified |
+| Correction rate | Incorrect initial answers successfully corrected |
+| Regression rate | Correct initial answers made incorrect |
+| Deep effectiveness | Adaptive guidance ka measured impact |
+| Memory effectiveness | Accumulated experience ka measured impact |
+| Error correlation | Entities kitni similar mistakes karti hain |
+| Discovery rate | Useful independent findings |
+| Recovery rate | Successfully corrected downstream deductions |
+| Calibration error | Confidence aur correctness ka difference |
+| Resource efficiency | Quality improvement per unit compute |
+| Learning retention | Established capability time ke saath maintain hui |
+| Transfer performance | Unseen problem families par improvement |
+
+## 24.5 [+] Longitudinal intelligence testing
+
+Same fixed package ko experience milestones ke across evaluate kiya jayega.
+
+- Before historical learning.
+- After 100 evaluated runs.
+- After 1,000 evaluated runs.
+- After 10,000 evaluated runs.
+- Subsequent controlled intervals.
+
+Har evaluation mein fresh unseen problems use honge.
+
+System demonstrate karega ki improvement memorized answers, extra compute, better tools ya actual learned reasoning policy mein se kis factor ke kaaran hua.
+
+## 24.6 Proposed performance gates
+
+| Metric | Initial target |
+|---|---:|
+| Mandatory endpoint representation | 100% |
+| Four-entity contribution or explicit abstention | 100% |
+| Dependency invalidation correctness in deterministic tests | 100% |
+| Fabricated evidence links | 0 |
+| Unrun tests shown as successful | 0 |
+| Stale answers presented as current | 0 |
+| Accuracy improvement over matched-compute Center | +5 percentage points |
+| Deep guidance improvement over neutral guidance | +3 percentage points |
+| Memory improvement over history-disabled version | +3 percentage points |
+| Harmful correction rate | Below 3% |
+
+Accuracy targets experimental release objectives hain. Statistically inconclusive results ko inconclusive hi report kiya jayega.
+
+---
+
+# 25. V2 ACCEPTANCE CRITERIA
+
+V2 ke completion ke liye following functional tests required honge.
+
+| ID | Test | Expected behaviour |
+|---|---|---|
+| T01 | Ambiguous problem | Missing critical requirements identify hon |
+| T02 | Human rejects assumption | Related reasoning update ho |
+| T03 | User changes endpoint | Affected graph regenerate ho |
+| T04 | Parallel execution | Center, Left, Right equal baseline scheduling priority par chalein |
+| T05 | Deep monitoring | Worker execution ke during useful control decisions possible hon |
+| T06 | Independent reasoning | Initial solutions reveal hone se pehle independently committed hon |
+| T07 | Mathematical error | Appropriate computation se detect ho |
+| T08 | Incorrect unanimous answer | Independent verification consensus overturn kar sake |
+| T09 | Parent deduction changes | Dependent deductions automatically reopen hon |
+| T10 | Unrelated branch | Previous valid work preserve ho |
+| T11 | Evidence mismatch | Claim verified mark na ho |
+| T12 | Wrong Deep instruction | Challenge aur correction possible ho |
+| T13 | Memory retrieval | Relevant historical strategy retrieve ho |
+| T14 | Incorrect historical learning | Strategy rollback possible ho |
+| T15 | Model version drift | Recalibration trigger ho |
+| T16 | Repeated unproductive reasoning | Intelligent termination ho |
+| T17 | Missing external information | Explicit uncertainty show ho |
+| T18 | Interrupted execution | Run resume ho |
+| T19 | Stale worker response | Newer revision overwrite na ho |
+| T20 | Model failure | Missing contribution visibly report ho |
+| T21 | New hypothesis | Dynamic deduction insert ho |
+| T22 | Counterfactual replay | Controlled intervention compare ho |
+| T23 | Privacy | Unauthorized users ko private memory access na mile |
+| T24 | Benchmark leakage | Evaluation answers reasoning memory se isolated hon |
+| T25 | Full export | Complete observable execution trace available ho |
+
+---
+
+# 26. ADDITIONAL INTELLIGENCE MECHANISMS — MERI STRONGEST RECOMMENDATIONS
+
+Ye woh capabilities hain jo mujhe tumhare architecture mein particularly valuable lagti hain.
+
+## 26.1 Deep should predict mistakes before they happen
+
+Deep har critical deduction assign karne se pehle prediction generate kare.
+
+Example:
+
+| Entity | Predicted risk |
+|---|---|
+| Center | Familiar solution prematurely accept karega |
+| Left | Mathematically valid but impractical solution |
+| Right | Weak anecdotal evidence overweight karega |
+| Deep | Historical pattern current problem par incorrectly apply karega |
+
+Baad mein predictions ko observed outcomes se compare kiya jayega.
+
+Isse Deep ki anticipatory intelligence measure hogi.
+
+## 26.2 Preserve minority intelligence
+
+Agar chaar mein se ek entity disagree karti hai, uska contribution preserve karo.
+
+History mein repeatedly valuable objections dene wali entity ke relevant objections ko higher investigation priority mile.
+
+Voting power automatically increase nahi hogi.
+
+## 26.3 Dedicated curiosity mechanism
+
+Deep continuously relevant unexplored questions identify karega.
+
+Questions prioritize honge according to:
+
+- Potential decision impact.
+- Current knowledge gap.
+- Novelty.
+- Uncertainty reduction.
+- Expected discovery value.
+
+## 26.4 Learn when to leave Center alone
+
+Deep ka excessive intervention powerful Center ki independent creativity aur exploration reduce kar sakta hai.
+
+Deep ko seekhna hoga:
+
+- Kab instruction deni hai.
+- Kab additional context dena hai.
+- Kab interrupt karna hai.
+- Kab independently explore karne dena hai.
+- Kab previous strategy abandon karni hai.
+
+## 26.5 Separate intelligence from knowledge
+
+Kisi entity ka factual knowledge weak hone se automatically uski reasoning capability weak classify nahi hogi.
+
+Separate performance profiles maintain honge.
+
+- Knowledge.
+- Reasoning.
+- Creativity.
+- Attention.
+- Judgment.
+- Verification.
+- Learning.
+- Adaptability.
+
+## 26.6 Generate problems for self-improvement
+
+Deep genuinely observed weaknesses ke basis par new practice problems create karega.
+
+Example:
+
+Center ambiguous probability questions mein fail hota hai.
+
+Deep generate karega:
+
+- Different host behaviours.
+- Different prior probabilities.
+- Hidden assumptions.
+- Changed sampling mechanisms.
+- Misleading familiar wording.
+
+Independent solver ya trusted evaluator answer keys establish karega. Uske baad controlled learning experiments honge.
+
+## 26.7 Prevent intelligence degradation
+
+Har learned strategy ko version-controlled maintain karo.
+
+Agar new strategy:
+
+- Mathematics improve karti hai.
+- Creativity degrade karti hai.
+- Practical reasoning unchanged rakhti hai.
+
+Toh strategy ko applicable mathematical contexts tak restrict kiya jayega.
+
+Aggregate score ke peeche individual capability degradation hide nahi hogi.
+
+## 26.8 Measure capability ceilings
+
+Deep identify karega ki problem current architecture se solve kyun nahi ho rahi.
+
+Possible limitations:
+
+- Missing knowledge.
+- Insufficient evidence.
+- Mathematical complexity.
+- Model capability limitation.
+- Incorrect problem decomposition.
+- Poor allocation.
+- Missing tools.
+- Conflicting objectives.
+- Fundamentally underdetermined problem.
+
+Isse future engineering direction objectively decide hogi.
+
+---
+
+# 27. FINAL PRODUCT PHILOSOPHY
+
+Poora system following continuous cycle par operate karega.
+
+```mermaid
+flowchart TD
+    A["Understand human intent"]
+    A --> B["Recall relevant experience"]
+    B --> C["Design thinking strategy"]
+    C --> D["Distribute deductions"]
+    D --> E["Think independently"]
+    E --> F["Challenge and verify"]
+    F --> G["Understand mistakes"]
+    G --> H["Improve reasoning"]
+    H --> I["Deliver answer"]
+    I --> J["Observe actual outcome"]
+    J --> K["Improve future intelligence"]
+    K --> B
+```
+
+Final system mein intelligence ke chaar dimensions honge.
+
+| Dimension | Responsibility |
+|---|---|
+| Foundation intelligence | Individual models ki inherent capabilities |
+| Collective intelligence | Multiple entities ka coordinated contribution |
+| Metacognitive intelligence | Apni thinking ko understand aur control karna |
+| Accumulated intelligence | Previous experiences se continuously improve hona |
+
+Meri nazar mein tumhare product ka sabse valuable proprietary component Deep ki accumulated model-specific memory aur us memory se thinking strategies generate karne ki capability hogi.
+
+Ek particular Center ke saath thousands of independently evaluated problems solve karne ke baad Deep ko increasingly precise understanding develop karni chahiye ki us Center aur baaki entities ki maximum collective capability kaise extract ki jaaye.
+
+**V2 ka ultimate success criterion ye hai ki same fixed intelligence package, same available tools aur comparable computational resources ke saath, experience accumulate karne ke baad genuinely unseen problems par apne earlier version se measurably better perform kare.**

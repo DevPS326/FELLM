@@ -1,0 +1,195 @@
+{
+ "T01": {
+  "want": "a confirmed exclusion disappears from work, grading and denominators",
+  "saw": [
+   "Recorded map: the answer \"Only the Bengaluru ODI\" and the still active E2 are shown as a conflict (q1 against e2) before any work.",
+   "Left unanswered, E2 is held: no deduction serves it, and the other three results go on.",
+   "Confirmed: E2 = NOT_APPLICABLE, reason \"Besides the Bengaluru ODI, which other fixtures of the day should be covered? Only the Bengaluru ODI\", reference q1. Score 3/3 (E1, E3, E5); E2 stands in no deduction and in no prompt as a result to be found.",
+   "With the link given by the map itself the exclusion follows from the answer, and it comes back when the answer is changed back."
+  ],
+  "ok": true
+ },
+ "T02": {
+  "want": "a locked scope allows relevant subquestions, blocks new objectives and keeps a legacy strict freeze",
+  "saw": [
+   "Scope lock: the double question D1 was cut into D17 and D18, a missing question inside the scope was added, and the step for the excluded objective was refused: \"Kal ke match ka vijeta kaun hoga?: ye nateeja aapne hata diya hai\".",
+   "Legacy map with the old lock: read as strict freeze. 0 steps were added after the plan, and 6 proposals were refused with \"is map mein nayi deductions band hain\"."
+  ],
+  "ok": true
+ },
+ "T03": {
+  "want": "every active node, including expanded nodes, has four separate submissions or an explicit recovery state",
+  "saw": [
+   "16 active nodes (3 of them added after the plan): 11 with four sealed submissions from four different calls, 5 marked \"partial\" with the missing role named (Center), after one recovery attempt.",
+   "No claim of a node is written before its barrier, and no first-pass prompt carries an answer of another role."
+  ],
+  "ok": true
+ },
+ "T04": {
+  "want": "a timeout contributes zero votes, and an initial hint containing the answer is rejected",
+  "saw": [
+   "Left never answered. After 55 s Deep let the silent call go and asked once more; after 150 s more that one timed out too. Left is \"missing\" on D1 (not an abstention, not a vote). The label reads: \"3 of 3 (Center, Right and Deep) separately derived 2, and code execution found the same result\".",
+   "A hint carrying a number that is not in the problem was refused before dispatch (\"it contained a number (2,000) that is in neither the question nor settled results\"); the neutral hint beside it went out.",
+   "Where the leak showed only in the answer, that attempt was discarded, the step went out again without the hint, and only the second, neutral answer is counted."
+  ],
+  "ok": true
+ },
+ "T05": {
+  "want": "a 3-of-4 vote can never render as 4-of-4, and authorship and later review stay distinct after alias shuffling",
+  "saw": [
+   "Three answered, Deep abstained, and all three wrote \"All four panelists agree ...\" into their text. The words were stripped, and in 6 runs the label always read \"3 of 4 (Center, Left and Right) tark se sahi maana\".",
+   "60 authorship links were checked against the sealed answers under 5 different letter orders; every review is stored apart from the author's own first level.",
+   "\"all four\" is only ever produced from a list of four names."
+  ],
+  "ok": true
+ },
+ "T06": {
+  "want": "official squad evidence cannot confirm the XI, and good evidence survives unrelated unknowns",
+  "saw": [
+   "Squad (D5) = supported by BCCI's own page although three roles abstained; confirmed XI (D6) = unknown. Counted: 5 of 10 pages, 5 statements backed (V2 had 0).",
+   "Even when the checker wrongly says the squad page carries the XI, the rule stops it at the last stage: \"this is an announced or probable team, not a confirmed XI\"."
+  ],
+  "ok": true
+ },
+ "T07": {
+  "want": "a schedule cannot verify actual play, and a late reconstruction cannot enter prospective scoring",
+  "saw": [
+   "The BCCI schedule settles the scheduled time (D1 supported) but not that play began: \"this is scheduled or proposed; it does not prove the event happened\".",
+   "Made at 16 Dec 2026, 14:52 IST, scheduled for 16 Dec 2026, 14:00 IST: labelled \"This was made at 16 Dec 2026, 14:52 IST, after the scheduled time 16 Dec 2026, 14:00 IST. It will not count as a prior f...\". After the result it stays out of the prospective score (n = 0, set aside 1).",
+   "The same work finished at 16 Dec 2026, 09:34 IST counts as made in advance: n = 1, Brier for Center's 65 % after a loss = 0.4225.",
+   "The live page found by the search never counts."
+  ],
+  "ok": true
+ },
+ "T08": {
+  "want": "E5's scoring method and all four numeric examples succeed while D3 is unresolved",
+  "saw": [
+   "At event 174 the method was ready and graded while all facts were still open (d1:pending, d2:pending, d3:pending, d4:pending, d5:pending, d6:pending, d11:pending, d12:pending).",
+   "Executed, not voted on: (0.68-1)^2 = 0.1024, (0.68-0)^2 = 0.4624, (0.57-1)^2 = 0.1849, (0.57-0)^2 = 0.3249.",
+   "E5 at the end: done, basis executed calculation."
+  ],
+  "ok": true
+ },
+ "T09": {
+  "want": "a new source count with no verified change earns zero quality credit, and an oscillating retry triggers a distinct strategy or a stop",
+  "saw": [
+   "6 further searches brought 10 new pages and no accepted one: credit \"kuch nahi\" each time, learned value 0 of 6.",
+   "No method was repeated on the same step: D12 issuer -> identity; D13 issuer -> identity; D14 issuer -> identity; D15 issuer -> identity; D11 issuer -> identity. Then: \"D6, D11, D12, D13, D14 and D15 : permitted methods found no evidence\".",
+   "Answers that kept flipping between two values led to 3 different attempts on D3 (check by Left; other by Center; other by Right, from Deep's own strategy), each worth \"kuch nahi\", no signature twice; the same strategy offered again was merged. Then a stop of the kind \"exhausted\" (\"no new available method remains that could change the result\"), with both values of D3 left standing: Left, Right, Deep ₹2,000 har ek, 4 din ka khaana | Center ₹1,500 har ek, 3 din ka khaana."
+  ],
+  "ok": true
+ },
+ "T10": {
+  "want": "one blocked branch leaves unrelated tasks running, and Deep can redirect extra effort during that work",
+  "saw": [
+   "While D1+D2+D3+D4+D5, D6+D12+D13+D14+D15, D9, D8+D7, D11 waited for SOOCHI, D3, D5, D11, 3 tasks were running: Deep plan ; Deep split d11; Right search d1+d2+d3+d4.",
+   "Redirected while others were still at work: taakat baantna on D1 (during Right, Left); taakat baantna on the whole run (during Right, Left); taakat baantna on D6+D12 (during Right, Center); search on D6+D12+D13 (during Center). New split at that moment: Center 20, Left 15, Right 65.",
+   "3 of the four independent answers on the method step D9 (Center, Left, Right) came in while slow searches (t16, t17, t18) were still out; D9 waits for none of them."
+  ],
+  "ok": true
+ },
+ "T11": {
+  "want": "a high priority is visibly distinct from a realized benefit, and the first run starts with unknown learned effectiveness",
+  "saw": [
+   "t33 (search): estimate 0.2 (impact 0.5, doubt 0.9, expected gain 0.6, learned from 0 uses), stored apart from what it brought: \"kuch nahi\", causal benefit \"naapa nahi gaya\".",
+   "A fresh memory gives no effectiveness at all; below five measured uses the rule of thumb stays, after that measured results move it.",
+   "V2's counts (source 2 of 2 useful) are kept for reading but steer nothing, because they only meant that something had changed."
+  ],
+  "ok": true
+ },
+ "T12": {
+  "want": "a stale response after revision is rejected, and re-executing the same event cannot double-count progress or memory",
+  "saw": [
+   "D3 was challenged while four calls were under way: 4 late hand-ins for version 1 were refused as stale (version 1 keeps 0 answers), and version 2 got four new ones.",
+   "The same event given a second time changed nothing (266 events before; one line \"dup\" after it).",
+   "A run noted six times gives exactly the totals of one.",
+   "The state rebuilt from the list of events is identical to the live one."
+  ],
+  "ok": true
+ },
+ "T13": {
+  "want": "a majority can be overturned by an independently verified counterexample, and an unsupported challenge cannot promote a lesson",
+  "saw": [
+   "Three said ₹1,500, one said ₹2,000, and nobody gave way. A separate derivation that ran on the machine gave ₹2,000: status \"verified\", reason \"More participants said otherwise (Center, Right and Deep ₹1,500), but code ran calculations along two different routes and both produced ₹2,000\".",
+   "Words: a counterexample by Right, confirmed by Left, brought down a statement all four had made; the step was thought again (version 3).",
+   "The same counterexample, not confirmed by a second role, changed nothing.",
+   "A lesson worded from a challenge stays a trial, is used in no run, and no \"it was right\" from the person can lift it."
+  ],
+  "ok": true
+ },
+ "T14": {
+  "want": "a false improvement fails a held-out test or is marked inconclusive, and history from an incompatible package stays inactive",
+  "saw": [
+   "A lesson that shone on its own kind (3 to 0) went to 16 questions of other kinds (naukri, kram, daambadha, darwaza, dabbe, niyam): \"doosri tarah ke 16 sawaalon par faayda saabit nahi hua (0 theek, 0 bigde): nateeja khula hai\". It was never used.",
+   "A lesson that did pass (7 to 0 on held-out kinds) is active in PKG-PIUVM; with another model as Right the package becomes PKG-1RHU4, and the same lesson sleeps there, unproved. The old record is kept beside it.",
+   "A silent change of one model puts all lessons to sleep until the package answers as itself again."
+  ],
+  "ok": true
+ },
+ "T15": {
+  "want": "a replay preserves unchanged evidence snapshots, re-evaluates only affected work, and no future outcome leaks into prior reasoning",
+  "saw": [
+   "One hint taken away from D7: D7 got a new version, 13 steps were not touched, 8 calls instead of 49 (first, first, first, first, simulate, final, audit, audit). All 10 pages kept their address, words, verdict and first date.",
+   "The outcome and the comment added afterwards are in no prompt and not in the replayed record.",
+   "Memory asked as of an earlier moment gives nothing that was learned later, and a replay is not counted as a new problem."
+  ],
+  "ok": true
+ },
+ "S07": {
+  "want": "a changed optional support sets off a sensitivity check of exactly the steps leaning on it; a critical change still reopens; unaffected work stays intact",
+  "saw": [
+   "D7 was handed to D9 as \"not known\" and later became ready (\"India\"). Deep's quick policy queued one check on D9 only, by Center, tied to event 424 (D7 par chaaron hisse aa gaye); decided 0 ms after it. Reply \"still stands\": a note, no new version, credit \"kuch nahi\".",
+   "Only steps with an optional support were ever checked (1 check); the same change is not checked twice.",
+   "Reply \"no longer stands\": D9 got version 2 (E16, caused by the check), all four answered again on the new ground, credit \"phir khola\"; 13 other steps kept their version and history.",
+   "With no optional support in the plan, the same run queues no check: nothing is shown that did not happen."
+  ],
+  "ok": true
+ },
+ "S09": {
+  "want": "the cricket regression keeps D1, D3 and the weather split, holds D7 as a range of opinions, delivers E5 in full, and keeps forecast stages apart",
+  "saw": [
+   "D1 split: scheduled time supported (BCCI), venue supported, actual status unknown (2 pages found, none counted: the schedule is not play, the live page is after the cutoff), first ODI supported (ICC), series supported (ICC).",
+   "D3 split: announced squad supported, likely XI unknown, confirmed XI unknown, availability changes unknown.",
+   "Weather: climate consensus with no record behind it (\"bahar ka saboot abhi nahi; 3 of 4 (Center, Left and Deep) ise sahi kaha\"), dated forecast unknown, measured conditions dormant (sirf tab: live jaankari jodne ki ijaazat ho).",
+   "D7: direction India; no single probability; spread of opinions 57% to 70% (not a calibrated number); trust in inputs \"low\" kept apart; evidential limits named: D6, D11, D12, D13, D14, D15.",
+   "E5 (e3) done: four Brier sums executed, ties/no result/cancellation fixed in advance, calibration by stage apart from Brier against a declared baseline, and only inputs published before the forecast.",
+   "At live depth the plan is cut at its limit (3 steps: D13, D14, D15) and the cut is written down, not hidden; every other planned step is there, the two sleeping ones included.",
+   "Snapshots: a run at 09:30 IST is \"toss se pehle\", a run at 13:40 IST with the board's toss page is \"toss ke baad\"; they are scored apart (toss se pehle: n 1, toss ke baad: n 1), with calibration bands kept apart from Brier, while the overall score counts this one match once, from its earliest stage (n 1). Writing the first run again with other numbers leaves its snapshot untouched.",
+   "A checker that says a page does not carry a statement and then quotes that statement as what the page says is refused, with a note; the page is not counted."
+  ],
+  "ok": true
+ },
+ "T16": {
+  "want": "the four-person Goa case: 6,972.50 one way, 7,745 round trip, 27.50 left or 745 over, 4,972.50 and 5,745 without food, tolls reported from the ledger",
+  "saw": [
+   "Round trip ₹7,745 (₹745 over), one way ₹6,972.50 (₹27.50 left); without food ₹5,745 and ₹4,972.50.",
+   "Ledger: D3 500*4 | D1 4/2 | D4 d1*3*2800 | D2 450*2 | D5 d2/15*103 | D6 (d4+d5)/4+d3 | D7 7000-d6. Every row is an executed sum with its inputs.",
+   "Left out of the ledger and named: \"Toll, parking aur ghoomna is hisaab mein nahi hain\"; \"Toll alag se lagega\".",
+   "Answered either way, the other case disappears and the same single number remains."
+  ],
+  "ok": true
+ },
+ "T17": {
+  "want": "a factual event, a forecast, a recommendation and a user preference each use the correct grader",
+  "saw": [
+   "Fact: \"Hall 12 December ko band tha\" is supported by one accepted record (The primary record says this: Pune Hall), three abstentions notwithstanding.",
+   "Forecast: delivered (done) with its outcome still \"pending\"; range 60 to 85 %, trust in the inputs \"medium\".",
+   "Recommendation: ready because reason, condition and price are all there (\"agar forecast 2 din pehle na badle\"; costs \"hall ka advance\").",
+   "Preference: settled by the approved map, given to everybody as a wish, never voted on or looked up; a step that would have asked for it was taken out.",
+   "The same advice without reason, condition and price is only \"consensus\": All agree, but missing: reason, conditions and cost."
+  ],
+  "ok": true
+ },
+ "T18": {
+  "want": "stop, resume, export and restore preserve revisions and package isolation, and a shared view contains no private run history",
+  "saw": [
+   "Stopped by the person after 30 s: closed as \"cancelled\", every open task ended, 28 late hand-ins refused.",
+   "Page lost after event 144: resumed from the stored events with 11 further calls instead of 23, same run id, earlier events untouched, same result.",
+   "Exported in 2 pieces and restored: identical state, D4 still at version 2 with its history.",
+   "A run of PKG-PIUVM handed to package PKG-1ESUC is not counted there.",
+   "Checked the page against id patterns only, because the private record is not in this copy.",
+   "The prepared examples leave no trace in memory, and the page itself carries no id, map or words of the real run."
+  ],
+  "ok": true
+ }
+}
